@@ -1,0 +1,147 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 80px;
+  scroll-behavior: smooth;
+}
+
+#header {
+  background-color: yellow;
+  position: fixed;
+  height: 75px;
+  display: flex;
+  width: 100%;
+  top: 0;
+  justify-content: flex-end;
+  z-index: 1000;
+}
+
+#nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-right: 30px;
+  gap: 20px;
+}
+
+#nav-bar a {
+  color: gray;
+  text-decoration: none;
+}
+
+#header-img {
+  width: 200px;
+  position: absolute;
+  left: 15px;
+  top: 15px;
+}
+
+main {
+  margin-top: 76px;
+  background-color: lightgray;
+}
+
+.flex_class {
+  display: flex;
+  justify-content: center;
+}
+
+#email  {
+  height: 35px;
+  padding: 10px;
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 15px;
+  margin-top: 50px;
+  width: 40%;
+  border-radius: 20px;
+  outline: 0;
+}
+
+#submit {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  width: 150px;
+  height: 40px;
+  color: navy;
+  background-color: yellow;
+  border-radius: 50px;
+}
+
+.sequential-list {
+  list-style: none;
+  margin-top: 100px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 35px;
+}
+
+.icons {
+  position: absolute;
+  left: 500px;
+}
+
+.list1 li {
+  margin-bottom: 80px;
+  position: relative;
+  left: 190px;
+}
+
+#nav-link2 {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.articles {
+  border: 2px solid;
+  border-color: white;
+  margin-top: 230px;
+  margin-bottom: 230px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 5px;
+  background-color: white;
+}
+.articles img {
+  width: 275px;
+  margin-top: 10px;
+}
+footer {
+  background-color: rgb(25,25,50);
+  color: white;
+  height: 150px;
+  font-size: 20px;
+}
+
+@media (width <= 1200px) {
+  .icons{
+    position: absolute;
+    left: 20px;
+  }
+
+  #nav-bar {
+    position: absolute;
+    top: 50px;
+}
+
+  #header {
+    height: 80px;
+  }
+
+@media (width <= 350px) {
+  #nav-bar {
+    display: none;
+  }
+  }
+}
